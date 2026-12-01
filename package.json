@@ -1,0 +1,1 @@
+{"description":"One brutally honest changelog line for an everyday habit: the chair that quietly became a wardrobe.","license":"MIT","main":"main.ts","name":"release-notes-real-life","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
